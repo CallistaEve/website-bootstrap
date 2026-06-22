@@ -1,0 +1,17 @@
+.hero{
+    background-color:#e94560;
+    padding:100px 20px;
+}
+
+.card img{
+    height:300px;
+    object-fit:cover;
+}
+
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
